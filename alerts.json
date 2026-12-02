@@ -8695,7 +8695,10 @@
       "notional": 913.99,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-02T10:34:47.871145+00:00",
+    "close_price": 26.48
   },
   {
     "alerted_at": "2026-11-19T20:21:43.063647+00:00",
