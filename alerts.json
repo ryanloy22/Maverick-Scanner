@@ -9335,5 +9335,33 @@
     "status": "stopped",
     "closed_at": "2026-11-25T21:29:19.512238+00:00",
     "close_price": 49.939999
+  },
+  {
+    "alerted_at": "2026-12-04T08:43:39.904401+00:00",
+    "ticker": "NET",
+    "type": "stock/etf",
+    "direction": "LONG",
+    "entry": 373.649994,
+    "stop_loss": 314.207002,
+    "target1": 444.981584,
+    "target2": 492.535978,
+    "target3": 563.867568,
+    "score": 8,
+    "rr_ratio": 1.2,
+    "atr": 23.777197,
+    "vol_ratio": 2.28,
+    "trend_aligned": true,
+    "notes": [
+      "Breakout+3",
+      "VolSurge x2.3+3",
+      "TrendAlign+2"
+    ],
+    "position": {
+      "units": 1.614993,
+      "dollar_risk": 96.0,
+      "notional": 603.44,
+      "account": "stocks",
+      "leverage": 4
+    }
   }
 ]
