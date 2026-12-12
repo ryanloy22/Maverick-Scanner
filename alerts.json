@@ -8754,7 +8754,10 @@
       "notional": 1017.57,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-12T05:38:53.041713+00:00",
+    "close_price": 20.799999
   },
   {
     "alerted_at": "2026-11-20T19:52:52.362673+00:00",
@@ -9362,7 +9365,10 @@
       "notional": 603.44,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-12T05:38:53.421674+00:00",
+    "close_price": 309.429993
   },
   {
     "alerted_at": "2026-12-11T05:40:28.738874+00:00",
