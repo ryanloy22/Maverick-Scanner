@@ -8878,7 +8878,10 @@
       "notional": 1083.83,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-24T18:34:30.844271+00:00",
+    "close_price": 36.689999
   },
   {
     "alerted_at": "2026-11-21T18:58:49.898352+00:00",
@@ -9000,7 +9003,10 @@
       "notional": 1080.31,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-24T18:34:30.939415+00:00",
+    "close_price": 36.689999
   },
   {
     "alerted_at": "2026-11-21T18:58:55.709443+00:00",
@@ -9153,7 +9159,10 @@
       "notional": 1080.31,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-24T18:34:31.098135+00:00",
+    "close_price": 36.689999
   },
   {
     "alerted_at": "2026-11-22T03:30:48.951594+00:00",
@@ -9306,7 +9315,10 @@
       "notional": 1080.31,
       "account": "stocks",
       "leverage": 4
-    }
+    },
+    "status": "stopped",
+    "closed_at": "2026-12-24T18:34:31.195300+00:00",
+    "close_price": 36.689999
   },
   {
     "alerted_at": "2026-11-23T00:25:45.330089+00:00",
